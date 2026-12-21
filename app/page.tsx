@@ -49,7 +49,7 @@ export default function Home() {
     <main>
       <header className="absolute inset-x-0 top-0 z-20 text-white">
         <div className="container-wide flex h-20 items-center justify-between">
-          <a href="#home" className="text-sm font-black tracking-[.16em]">OA<span className="text-amber">.</span></a>
+          <a href="#home" aria-label="Olatunde Aboaba home" className="flex h-11 w-11 items-center justify-center rounded-xl border border-white/20 bg-white/10 text-sm font-black tracking-tight text-white shadow-lg transition hover:border-teal hover:bg-teal hover:text-ink">O<span className="text-amber">A</span></a>
           <nav className="hidden items-center gap-8 text-sm text-white/75 md:flex">
             <a className="hover:text-white" href="#about">About</a>
             <a className="hover:text-white" href="#work">Selected work</a>
