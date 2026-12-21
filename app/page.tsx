@@ -70,6 +70,7 @@ export default function Home() {
             <div className="mt-10 flex flex-wrap gap-4">
               <a href="#work" className="rounded-full bg-amber px-7 py-3.5 text-sm font-extrabold text-ink transition hover:bg-white">Explore my work ↗</a>
               <a href="#about" className="rounded-full border border-white/25 px-7 py-3.5 text-sm font-bold text-white transition hover:bg-white/10">More about me</a>
+              <a href="/Olatunde_Aboaba_Professional_Portfolio.pdf" download className="rounded-full border border-teal/60 px-7 py-3.5 text-sm font-bold text-teal transition hover:bg-teal hover:text-ink">Download portfolio ↓</a>
             </div>
             <div className="mt-14 flex flex-wrap gap-x-10 gap-y-4 border-t border-white/15 pt-7 text-xs text-white/55">
               <span><b className="text-white">01</b> Public-sector experience</span>
