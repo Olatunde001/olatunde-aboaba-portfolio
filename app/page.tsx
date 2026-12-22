@@ -3,7 +3,7 @@ const projects = [
     number: "01",
     category: "Institutional web development",
     title: "Federal Training Centre Enugu",
-    description: "Designed and deployed a responsive institutional website to strengthen digital presence and improve access to Centre information.",
+    description: "Designed and deployed a responsive institutional website for FTC Enugu, with a modern public information presence covering the Centre and its programmes. The original proposal also outlined an online admissions and screening workflow, credential uploads, confirmation receipts, and a Remita payment link; those items are proposal scope and are not claimed here as deployed features.",
     status: "Live website",
     href: "https://ftcenugu.edu.ng/",
     accent: "border-teal"
