@@ -12,7 +12,7 @@ const projects = [
     number: "02",
     category: "Examination technology",
     title: "National Secretarial Examination Portal",
-    description: "A demonstration portal concept for examination guidance, qualification pathways, resources and certificate-verification workflows.",
+    description: "A live demonstration prototype accompanying a proposal for a dedicated National Secretarial Examination website under the OHCSF domain. The proposal outlines scheme information, learning resources, examination guidance, centre listings, announcements, candidate support, and an authorised content dashboard. Official subdomain deployment and future registration, payment, results, and certificate workflows remain subject to technical review and approval.",
     status: "Live demonstration",
     href: "https://nse-portal-five.vercel.app/",
     accent: "border-amber"
