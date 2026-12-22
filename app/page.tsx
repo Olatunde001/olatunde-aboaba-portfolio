@@ -194,7 +194,7 @@ export default function Home() {
           <p className="eyebrow">Have an idea in mind?</p>
           <div className="mt-4 grid gap-8 md:grid-cols-[1fr_auto] md:items-end">
             <div><h2 className="max-w-2xl text-4xl font-semibold tracking-tight md:text-6xl">Let’s make something meaningful.</h2><a className="mt-6 inline-block text-xl text-amber hover:text-white" href="mailto:olatundeaboaba@yahoo.com">olatundeaboaba@yahoo.com</a></div>
-            <div className="space-y-3 text-sm text-white/60"><p>Abuja, Nigeria</p><a href="tel:+2348156002313" className="block hover:text-white">+234 815 600 2313</a><a className="block hover:text-white" href="https://www.linkedin.com/in/olatunde-aboaba-98ba333ba/" target="_blank" rel="noreferrer">LinkedIn</a><a className="block hover:text-white" href="https://ftcenugu.edu.ng/" target="_blank" rel="noreferrer">Federal Training Centre Enugu</a></div>
+            <div className="space-y-3 text-sm text-white/60"><p>Abuja, Nigeria</p><a href="https://wa.me/2348156002313" className="block hover:text-white" target="_blank" rel="noreferrer">+234 815 600 2313</a><a className="block hover:text-white" href="https://www.linkedin.com/in/olatunde-aboaba-98ba333ba/" target="_blank" rel="noreferrer">LinkedIn</a></div>
           </div>
           <div className="mt-16 flex flex-col justify-between gap-3 border-t border-white/15 pt-6 text-xs text-white/35 md:flex-row"><span>© {new Date().getFullYear()} Olatunde Aboaba. All rights reserved.</span><span>Public service · Digital innovation · Strategy</span></div>
         </div>
