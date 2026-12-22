@@ -108,7 +108,7 @@ export default function Home() {
               </div>
             </div>
             <div className="ml-auto mt-4 w-fit rounded-2xl bg-white px-5 py-4 text-ink shadow-soft">
-              <p className="text-2xl font-black">04</p><p className="text-[10px] font-bold uppercase tracking-widest text-slate-500">Featured projects</p>
+              <p className="text-2xl font-black">06</p><p className="text-[10px] font-bold uppercase tracking-widest text-slate-500">Portfolio projects</p>
             </div>
           </div>
         </div>
