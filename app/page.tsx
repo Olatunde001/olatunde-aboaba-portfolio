@@ -30,7 +30,7 @@ const projects = [
     number: "05",
     category: "Business website redesign",
     title: "FAK Limited",
-    description: "A website development proposal prepared for Fast Approach Konstruction Limited to strengthen the company’s online presence and present its services more clearly.",
+    description: "A strategic website revamp proposal for Fast Approach Konstruction Limited. It outlines a shift from a static project showcase toward stronger B2B lead capture, deep-dive project case studies, interactive project visuals and mapping, and potential client and partner value features. These are proposed directions, not implemented features.",
     status: "Proposal",
     href: "mailto:olatundeaboaba@yahoo.com?subject=FAK%20Limited%20website%20proposal",
     accent: "border-teal"
