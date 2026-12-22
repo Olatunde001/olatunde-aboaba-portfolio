@@ -27,6 +27,15 @@ const projects = [
     accent: "border-orange-400"
   },
   {
+    number: "05",
+    category: "Business website redesign",
+    title: "FAK Limited",
+    description: "A website development proposal prepared for Fast Approach Konstruction Limited to strengthen the company’s online presence and present its services more clearly.",
+    status: "Proposal",
+    href: "mailto:olatundeaboaba@yahoo.com?subject=FAK%20Limited%20website%20proposal",
+    accent: "border-teal"
+  },
+  {
     number: "04",
     category: "Institutional redesign",
     title: "Federal Training Centre Lagos",
