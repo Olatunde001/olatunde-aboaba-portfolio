@@ -36,6 +36,15 @@ const projects = [
     accent: "border-teal"
   },
   {
+    number: "06",
+    category: "E-commerce transition",
+    title: "Zassh Zobo Drinks",
+    description: "A proposal to move Zassh from offline door-to-door sales toward a digital ordering flow. Options include an online storefront or WhatsApp-native ordering, with pre-orders, group orders, inventory visibility, and desk-delivery details. These are proposed approaches, not implemented features.",
+    status: "Proposal",
+    href: "mailto:olatundeaboaba@yahoo.com?subject=Zassh%20e-commerce%20proposal",
+    accent: "border-amber"
+  },
+  {
     number: "04",
     category: "Institutional redesign",
     title: "Federal Training Centre Lagos",
