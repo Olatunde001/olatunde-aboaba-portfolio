@@ -185,28 +185,4 @@ export default function Home() {
     </main>
   );
 }
-
----CSS_SPLIT---
-@tailwind base;
-@tailwind components;
-@tailwind utilities;
-
-:root { color-scheme: light; }
-html { scroll-behavior: smooth; }
-body { margin: 0; background: #f5f7fa; color: #182b40; }
-::selection { background: #d4eeee; color: #10243a; }
-.container-wide { width: min(1160px, calc(100% - 48px)); margin-inline: auto; }
-.eyebrow { letter-spacing: .18em; text-transform: uppercase; font-size: .7rem; font-weight: 800; color: #159a9c; }
-.grid-pattern {
-  background-image: linear-gradient(rgba(255,255,255,.055) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,.055) 1px, transparent 1px);
-  background-size: 42px 42px;
-}
-.project-card { transition: transform .25s ease, box-shadow .25s ease; }
-.project-card:hover { transform: translateY(-5px); box-shadow: 0 22px 55px rgba(16,36,58,.12); }
-a { text-underline-offset: 4px; }
-a:focus-visible { outline: 3px solid #f2a93b; outline-offset: 4px; border-radius: 4px; }
-@media (prefers-reduced-motion: reduce) {
-  html { scroll-behavior: auto; }
-  *, *::before, *::after { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; scroll-behavior: auto !important; transition-duration: 0.01ms !important; }
-}
 
