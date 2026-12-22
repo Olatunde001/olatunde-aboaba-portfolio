@@ -39,7 +39,7 @@ const projects = [
     number: "04",
     category: "Institutional redesign",
     title: "Federal Training Centre Lagos",
-    description: "A website redesign and demonstration concept focused on clearer navigation and access to institutional and academic information.",
+    description: "A proposed complete website revamp and digital portal redesign for FTC Lagos. The plan covers a mobile-first institutional site, academic programmes and public notices, plus proposed online admissions and course registration workflows with submission tracking and an administrator dashboard. These are proposal scope items; the project is not presented as an approved deployment.",
     status: "Proposal / demo",
     href: "https://ftc-lagos-institutional-site.vercel.app/",
     accent: "border-blue-500"
