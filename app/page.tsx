@@ -41,7 +41,6 @@ const projects = [
     title: "Zassh Zobo Drinks",
     description: "A proposal to move Zassh from offline door-to-door sales toward a digital ordering flow. Options include an online storefront or WhatsApp-native ordering, with pre-orders, group orders, inventory visibility, and desk-delivery details. These are proposed approaches, not implemented features.",
     status: "Proposal",
-    href: "mailto:olatundeaboaba@yahoo.com?subject=Zassh%20e-commerce%20proposal",
     accent: "border-amber"
   },
   {
@@ -164,7 +163,7 @@ export default function Home() {
                 <p className="mt-8 text-xs font-bold uppercase tracking-[.14em] text-teal">{project.category}</p>
                 <h3 className="mt-2 text-2xl font-semibold text-ink">{project.title}</h3>
                 <p className="mt-4 min-h-20 leading-7 text-slate-500">{project.description}</p>
-                <a href={project.href} target="_blank" rel="noreferrer" className="mt-7 inline-flex text-sm font-extrabold text-ink hover:text-teal">View project</a>
+                {project.href && <a href={project.href} target="_blank" rel="noreferrer" className="mt-7 inline-flex text-sm font-extrabold text-ink hover:text-teal">View project</a>}
               </article>
             ))}
           </div>
