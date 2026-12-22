@@ -84,7 +84,7 @@ export default function Home() {
               <div className="flex h-full flex-col justify-between rounded-[1.4rem] border border-white/10 bg-ink/35 p-7">
                 <div className="flex items-center justify-between"><span className="eyebrow">Portfolio / 2026</span><span className="h-2 w-2 rounded-full bg-teal" /></div>
                 <div>
-                  <div className="mb-5 h-16 w-16 rounded-2xl bg-amber/15 p-4 text-3xl text-amber">OA</div>
+                  <div aria-label="OA" className="mb-5 flex h-16 w-16 items-center justify-center rounded-2xl border border-teal/50 bg-navy text-2xl font-black tracking-tight shadow-lg"><span className="text-teal">O</span><span className="text-amber">A</span></div>
                   <p className="text-3xl font-semibold leading-tight">People.<br/>Process.<br/><span className="text-teal">Possibility.</span></p>
                 </div>
                 <p className="text-xs leading-6 text-white/55">A multidisciplinary approach to public service and digital problem-solving.</p>
