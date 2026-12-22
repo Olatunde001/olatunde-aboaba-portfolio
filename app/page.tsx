@@ -90,7 +90,7 @@ export default function Home() {
                 <p className="text-xs leading-6 text-white/55">A multidisciplinary approach to public service and digital problem-solving.</p>
               </div>
             </div>
-            <div className="absolute -bottom-5 -left-8 rounded-2xl bg-white px-5 py-4 text-ink shadow-soft">
+            <div className="ml-auto mt-4 w-fit rounded-2xl bg-white px-5 py-4 text-ink shadow-soft">
               <p className="text-2xl font-black">04</p><p className="text-[10px] font-bold uppercase tracking-widest text-slate-500">Featured projects</p>
             </div>
           </div>
