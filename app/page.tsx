@@ -52,11 +52,12 @@ export default function Home() {
           <a href="#home" aria-label="Olatunde Aboaba home" className="flex h-11 w-11 items-center justify-center rounded-xl border border-teal/50 bg-navy text-sm font-black tracking-tight shadow-lg transition hover:border-amber hover:bg-ink"><span className="text-teal">O</span><span className="text-amber">A</span></a>
           <nav className="hidden items-center gap-8 text-sm text-white/75 md:flex">
             <a className="hover:text-white" href="#about">About</a>
+            <a className="hover:text-white" href="#experience">Experience</a>
             <a className="hover:text-white" href="#work">Selected work</a>
             <a className="hover:text-white" href="#expertise">Expertise</a>
             <a className="hover:text-white" href="#contact">Contact</a>
           </nav>
-          <a href="mailto:olatundeaboaba@yahoo.com" className="rounded-full border border-white/30 px-5 py-2.5 text-xs font-bold transition hover:bg-white hover:text-ink">Let's connect ↗</a>
+          <a href="mailto:olatundeaboaba@yahoo.com" className="rounded-full border border-white/30 px-5 py-2.5 text-xs font-bold transition hover:bg-white hover:text-ink">Let’s connect</a>
         </div>
       </header>
 
@@ -68,9 +69,9 @@ export default function Home() {
             <h1 className="max-w-3xl text-5xl font-semibold leading-[1.06] tracking-tight md:text-7xl">Turning ideas into <span className="text-teal">useful</span> digital experiences.</h1>
             <p className="mt-7 max-w-2xl text-lg leading-8 text-white/70">I’m Olatunde Aboaba — a public-sector professional, educator and digital solutions developer interested in making institutional services clearer, more accessible and more effective.</p>
             <div className="mt-10 flex flex-wrap gap-4">
-              <a href="#work" className="rounded-full bg-amber px-7 py-3.5 text-sm font-extrabold text-ink transition hover:bg-white">Explore my work ↗</a>
+              <a href="#work" className="rounded-full bg-amber px-7 py-3.5 text-sm font-extrabold text-ink transition hover:bg-white">Explore my work</a>
               <a href="#about" className="rounded-full border border-white/25 px-7 py-3.5 text-sm font-bold text-white transition hover:bg-white/10">More about me</a>
-              <a href="/Olatunde_Aboaba_Professional_Portfolio.pdf" download className="rounded-full border border-teal/60 px-7 py-3.5 text-sm font-bold text-teal transition hover:bg-teal hover:text-ink">Download portfolio ↓</a>
+              <a href="/Olatunde_Aboaba_Professional_Portfolio.pdf" download className="rounded-full border border-teal/60 px-7 py-3.5 text-sm font-bold text-teal transition hover:bg-teal hover:text-ink">Download portfolio</a>
             </div>
             <div className="mt-14 flex flex-wrap gap-x-10 gap-y-4 border-t border-white/15 pt-7 text-xs text-white/55">
               <span><b className="text-white">01</b> Public-sector experience</span>
@@ -90,7 +91,7 @@ export default function Home() {
               </div>
             </div>
             <div className="absolute -bottom-5 -left-8 rounded-2xl bg-white px-5 py-4 text-ink shadow-soft">
-              <p className="text-2xl font-black">09</p><p className="text-[10px] font-bold uppercase tracking-widest text-slate-500">Portfolio projects</p>
+              <p className="text-2xl font-black">04</p><p className="text-[10px] font-bold uppercase tracking-widest text-slate-500">Featured projects</p>
             </div>
           </div>
         </div>
@@ -101,7 +102,34 @@ export default function Home() {
         <div className="max-w-3xl">
           <p className="text-xl leading-9 text-slate-600">My work sits at the intersection of public administration, education, communication and technology. Through my public-service responsibilities and independent projects, I explore practical ways to improve how organisations communicate, manage information and deliver services.</p>
           <p className="mt-5 leading-8 text-slate-500">I currently serve in the Federal Public Service and have undertaken a LEAD-P posting at the Office of the Head of the Civil Service of the Federation, within the Learning and Development Department’s Examinations Branch. My experience informs a practical interest in digitising administrative processes and designing accessible institutional services.</p>
-          <a href="https://www.linkedin.com/in/olatunde-aboaba-98ba333ba/" target="_blank" rel="noreferrer" className="mt-7 inline-flex font-bold text-teal hover:text-ink">Connect on LinkedIn ↗</a>
+          <a href="https://www.linkedin.com/in/olatunde-aboaba-98ba333ba/" target="_blank" rel="noreferrer" className="mt-7 inline-flex font-bold text-teal hover:text-ink">Connect on LinkedIn</a>
+        </div>
+      </section>
+
+      <section id="experience" className="bg-white py-24 md:py-28" aria-labelledby="experience-title">
+        <div className="container-wide">
+          <div className="grid gap-8 md:grid-cols-[.7fr_1.3fr]">
+            <div><p className="eyebrow">Professional experience</p><h2 id="experience-title" className="mt-3 text-4xl font-semibold tracking-tight text-ink md:text-5xl">Service, education and practical technology.</h2></div>
+            <p className="max-w-3xl text-lg leading-8 text-slate-600">My experience combines public administration, examination operations, teaching and technology facilitation. Across these settings, I focus on clear communication, careful information handling and useful improvements to everyday work.</p>
+          </div>
+          <div className="mt-12 grid gap-5 md:grid-cols-2">
+            <article className="rounded-3xl border border-slate-200 bg-paper p-7 md:p-9">
+              <p className="text-xs font-bold uppercase tracking-[.14em] text-teal">Federal Public Service · Education Officer</p>
+              <h3 className="mt-3 text-2xl font-semibold text-ink">Public administration and examination services</h3>
+              <p className="mt-4 leading-7 text-slate-600">Undertook a LEAD-P posting at the Office of the Head of the Civil Service of the Federation, in the Learning and Development Department’s Examinations Branch.</p>
+              <ul className="mt-5 space-y-2 text-sm leading-6 text-slate-500"><li>Examination administration and coordination</li><li>Processing transcripts, statements of results and authentication letters</li><li>Preparing official correspondence, reports and memoranda</li><li>Exploring administrative workflow improvement and digital transformation proposals</li></ul>
+            </article>
+            <article className="rounded-3xl border border-slate-200 bg-paper p-7 md:p-9">
+              <p className="text-xs font-bold uppercase tracking-[.14em] text-teal">Education · ICT · Robotics</p>
+              <h3 className="mt-3 text-2xl font-semibold text-ink">Teaching and technology facilitation</h3>
+              <p className="mt-4 leading-7 text-slate-600">Approximately ten years of teaching experience, with particular focus on ICT and robotics instruction.</p>
+              <p className="mt-4 leading-7 text-slate-500">This background informs a practical approach to explaining technology, supporting learning and shaping digital services around the people who use them.</p>
+            </article>
+          </div>
+          <div className="mt-8 rounded-3xl bg-ink p-7 text-white md:p-9">
+            <p className="eyebrow">Qualifications</p>
+            <div className="mt-5 grid gap-4 text-sm leading-6 text-white/75 md:grid-cols-2"><p><strong className="text-white">B.A.Ed. Adult Education</strong><br/>Geography major · English minor</p><p><strong className="text-white">Postgraduate Diploma</strong><br/>Public Relations</p><p><strong className="text-white">M.Sc. Mass Communication</strong><br/>Public Relations and Advertising</p><p><strong className="text-white">Procurement</strong><br/>Course completed</p></div>
+          </div>
         </div>
       </section>
 
@@ -118,13 +146,13 @@ export default function Home() {
                 <p className="mt-8 text-xs font-bold uppercase tracking-[.14em] text-teal">{project.category}</p>
                 <h3 className="mt-2 text-2xl font-semibold text-ink">{project.title}</h3>
                 <p className="mt-4 min-h-20 leading-7 text-slate-500">{project.description}</p>
-                <a href={project.href} target="_blank" rel="noreferrer" className="mt-7 inline-flex text-sm font-extrabold text-ink hover:text-teal">View project ↗</a>
+                <a href={project.href} target="_blank" rel="noreferrer" className="mt-7 inline-flex text-sm font-extrabold text-ink hover:text-teal">View project</a>
               </article>
             ))}
           </div>
           <div className="mt-8 rounded-3xl bg-ink p-8 text-white md:flex md:items-center md:justify-between md:p-10">
             <div><p className="eyebrow">Beyond the browser</p><h3 className="mt-3 text-2xl font-semibold">Strategy, systems & public-sector innovation</h3><p className="mt-2 max-w-2xl text-sm leading-6 text-white/60">Including an OHCSF performance-management automation proposal, a digital academic-records service concept, business transformation proposals and CivicTrust exploration.</p></div>
-            <a href="mailto:olatundeaboaba@yahoo.com?subject=Portfolio%20enquiry" className="mt-6 inline-flex shrink-0 rounded-full bg-teal px-6 py-3 text-sm font-bold text-white hover:bg-white hover:text-ink md:ml-8 md:mt-0">Discuss a project ↗</a>
+            <a href="mailto:olatundeaboaba@yahoo.com?subject=Portfolio%20enquiry" className="mt-6 inline-flex shrink-0 rounded-full bg-teal px-6 py-3 text-sm font-bold text-white hover:bg-white hover:text-ink md:ml-8 md:mt-0">Discuss a project</a>
           </div>
         </div>
       </section>
@@ -140,7 +168,7 @@ export default function Home() {
       <section className="bg-[#e9f3f3] py-20">
         <div className="container-wide grid gap-8 md:grid-cols-[1fr_auto] md:items-center">
           <div><p className="eyebrow">A little more context</p><h2 className="mt-3 text-3xl font-semibold text-ink">Education shaped my perspective.</h2><p className="mt-4 max-w-2xl leading-7 text-slate-600">B.A.Ed. Adult Education · Postgraduate Diploma in Public Relations · M.Sc. Mass Communication (Public Relations and Advertising) · Procurement course completed.</p></div>
-          <a href="https://www.linkedin.com/in/olatunde-aboaba-98ba333ba/" target="_blank" rel="noreferrer" className="rounded-full border border-ink/20 px-6 py-3 text-sm font-bold text-ink hover:bg-ink hover:text-white">Professional background ↗</a>
+          <a href="https://www.linkedin.com/in/olatunde-aboaba-98ba333ba/" target="_blank" rel="noreferrer" className="rounded-full border border-ink/20 px-6 py-3 text-sm font-bold text-ink hover:bg-ink hover:text-white">Professional background</a>
         </div>
       </section>
 
@@ -148,8 +176,8 @@ export default function Home() {
         <div className="container-wide">
           <p className="eyebrow">Have an idea in mind?</p>
           <div className="mt-4 grid gap-8 md:grid-cols-[1fr_auto] md:items-end">
-            <div><h2 className="max-w-2xl text-4xl font-semibold tracking-tight md:text-6xl">Let’s make something meaningful.</h2><a className="mt-6 inline-block text-xl text-amber hover:text-white" href="mailto:olatundeaboaba@yahoo.com">olatundeaboaba@yahoo.com ↗</a></div>
-            <div className="space-y-3 text-sm text-white/60"><p>Abuja, Nigeria</p><p>+234 815 600 2313</p><a className="block hover:text-white" href="https://www.linkedin.com/in/olatunde-aboaba-98ba333ba/" target="_blank" rel="noreferrer">LinkedIn ↗</a><a className="block hover:text-white" href="https://ftcenugu.edu.ng/" target="_blank" rel="noreferrer">Federal Training Centre Enugu ↗</a></div>
+            <div><h2 className="max-w-2xl text-4xl font-semibold tracking-tight md:text-6xl">Let’s make something meaningful.</h2><a className="mt-6 inline-block text-xl text-amber hover:text-white" href="mailto:olatundeaboaba@yahoo.com">olatundeaboaba@yahoo.com</a></div>
+            <div className="space-y-3 text-sm text-white/60"><p>Abuja, Nigeria</p><a href="tel:+2348156002313" className="block hover:text-white">+234 815 600 2313</a><a className="block hover:text-white" href="https://www.linkedin.com/in/olatunde-aboaba-98ba333ba/" target="_blank" rel="noreferrer">LinkedIn</a><a className="block hover:text-white" href="https://ftcenugu.edu.ng/" target="_blank" rel="noreferrer">Federal Training Centre Enugu</a></div>
           </div>
           <div className="mt-16 flex flex-col justify-between gap-3 border-t border-white/15 pt-6 text-xs text-white/35 md:flex-row"><span>© {new Date().getFullYear()} Olatunde Aboaba. All rights reserved.</span><span>Public service · Digital innovation · Strategy</span></div>
         </div>
@@ -157,3 +185,28 @@ export default function Home() {
     </main>
   );
 }
+
+---CSS_SPLIT---
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root { color-scheme: light; }
+html { scroll-behavior: smooth; }
+body { margin: 0; background: #f5f7fa; color: #182b40; }
+::selection { background: #d4eeee; color: #10243a; }
+.container-wide { width: min(1160px, calc(100% - 48px)); margin-inline: auto; }
+.eyebrow { letter-spacing: .18em; text-transform: uppercase; font-size: .7rem; font-weight: 800; color: #159a9c; }
+.grid-pattern {
+  background-image: linear-gradient(rgba(255,255,255,.055) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,.055) 1px, transparent 1px);
+  background-size: 42px 42px;
+}
+.project-card { transition: transform .25s ease, box-shadow .25s ease; }
+.project-card:hover { transform: translateY(-5px); box-shadow: 0 22px 55px rgba(16,36,58,.12); }
+a { text-underline-offset: 4px; }
+a:focus-visible { outline: 3px solid #f2a93b; outline-offset: 4px; border-radius: 4px; }
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; scroll-behavior: auto !important; transition-duration: 0.01ms !important; }
+}
+
