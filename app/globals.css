@@ -12,8 +12,18 @@ body { margin: 0; background: #f5f7fa; color: #182b40; }
   background-image: linear-gradient(rgba(255,255,255,.055) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,.055) 1px, transparent 1px);
   background-size: 42px 42px;
 }
-.project-card { transition: transform .25s ease, box-shadow .25s ease; }
-.project-card:hover { transform: translateY(-5px); box-shadow: 0 22px 55px rgba(16,36,58,.12); }
+.project-card { position: relative; overflow: hidden; transition: transform .28s ease, box-shadow .28s ease, border-color .28s ease; animation: card-enter .65s both; }
+.project-card::after { content: ""; position: absolute; inset: 0; pointer-events: none; opacity: 0; background: radial-gradient(circle at 100% 0%, rgba(21,154,156,.12), transparent 38%); transition: opacity .28s ease; }
+.project-card:hover { transform: translateY(-8px) scale(1.012); box-shadow: 0 24px 60px rgba(16,36,58,.18); border-color: rgba(21,154,156,.45); }
+.project-card:hover::after { opacity: 1; }
+.project-card:nth-child(2) { animation-delay: 90ms; }
+.project-card:nth-child(3) { animation-delay: 180ms; }
+.project-card:nth-child(4) { animation-delay: 270ms; }
+.project-card:nth-child(5) { animation-delay: 360ms; }
+.project-card:nth-child(6) { animation-delay: 450ms; }
+@keyframes card-enter { from { opacity: 0; transform: translateY(18px); } to { opacity: 1; transform: translateY(0); } }
+section[id="expertise"] { background: linear-gradient(180deg, #f5f7fa 0%, #e9f3f3 100%); }
+section[id="work"] { background: linear-gradient(135deg, #fff 0%, #f2f8f8 52%, #fff7e8 100%); }
 a { text-underline-offset: 4px; }
 a:focus-visible { outline: 3px solid #f2a93b; outline-offset: 4px; border-radius: 4px; }
 @media (prefers-reduced-motion: reduce) {
