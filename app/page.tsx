@@ -159,7 +159,7 @@ export default function Home() {
           <div className="mt-12 grid gap-5 md:grid-cols-2">
             {projects.map((project) => (
               <article key={project.number} className={`project-card group rounded-3xl border border-slate-200 border-t-4 ${project.accent} bg-gradient-to-br from-white via-paper to-white p-7 shadow-soft md:p-9`}>
-                <div className="flex items-center justify-between"><span className="text-xs font-black tracking-widest text-slate-400">{project.number} / {project.status.includes("Proposal") ? "PROPOSAL" : "PROJECT"}</span><span className={`rounded-full px-3 py-1 text-[10px] font-bold uppercase tracking-wider ${project.status === "Proposal" || project.status.includes("Proposal") ? "bg-amber/15 text-ink" : "bg-teal/10 text-teal"}`}>{project.status}</span></div>
+                <div className="flex items-center justify-between"><span className="text-xs font-black tracking-widest text-slate-400">{project.number} / {project.status.includes("Proposal") ? "PROPOSAL" : "PROJECT"}</span><span className={`rounded-full px-3 py-1 text-[10px] font-bold uppercase tracking-wider ${project.status === "Proposal" || project.status.includes("Proposal") ? "bg-amber/15 text-ink" : "bg-teal/10 text-teal"}`}>{project.status === "Proposal" ? "Proposed" : project.status === "Proposal / demo" ? "Proposal demo" : project.status}</span></div>
                 <p className="mt-8 text-xs font-bold uppercase tracking-[.14em] text-teal">{project.category}</p>
                 <h3 className="mt-2 text-2xl font-semibold text-ink">{project.title}</h3>
                 <p className="mt-4 min-h-20 leading-7 text-slate-500">{project.description}</p>
