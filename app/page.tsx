@@ -162,7 +162,7 @@ export default function Home() {
                 <div className="flex items-center justify-between"><span className="text-xs font-black tracking-widest text-slate-400">{project.number} / PROJECT</span><span className={`rounded-full px-3 py-1 text-[10px] font-bold uppercase tracking-wider ${project.status === "Proposal" || project.status.includes("Proposal") ? "bg-amber/15 text-ink" : "bg-teal/10 text-teal"}`}>{project.status}</span></div>
                 <p className="mt-8 text-xs font-bold uppercase tracking-[.14em] text-teal">{project.category}</p>
                 <h3 className="mt-2 text-2xl font-semibold text-ink">{project.title}</h3>
-                <details className="mt-4 group/details"><summary className="cursor-pointer list-none leading-7 text-slate-600 marker:hidden focus-visible:outline focus-visible:outline-2 focus-visible:outline-amber">{project.description}<span className="ml-2 text-xs font-bold uppercase tracking-wider text-teal group-open/details:hidden">More</span><span className="ml-2 hidden text-xs font-bold uppercase tracking-wider text-teal group-open/details:inline">Less</span></summary></details>
+                <p className="mt-4 min-h-20 leading-7 text-slate-500">{project.description}</p>
                 {project.href && <a href={project.href} target="_blank" rel="noreferrer" className="mt-7 inline-flex text-sm font-extrabold text-ink hover:text-teal">View project</a>}
               </article>
             ))}
