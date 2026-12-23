@@ -27,7 +27,7 @@ const projects = [
     accent: "border-orange-400"
   },
   {
-    number: "05",
+    number: "04",
     category: "Business website redesign",
     title: "FAK Limited",
     description: "A strategic website revamp proposal for Fast Approach Konstruction Limited. It outlines a shift from a static project showcase toward stronger B2B lead capture, deep-dive project case studies, interactive project visuals and mapping, and potential client and partner value features. These are proposed directions, not implemented features.",
@@ -36,7 +36,7 @@ const projects = [
     accent: "border-teal"
   },
   {
-    number: "06",
+    number: "05",
     category: "E-commerce transition",
     title: "Zassh Zobo Drinks",
     description: "A proposal to move Zassh from offline door-to-door sales toward a digital ordering flow. Options include an online storefront or WhatsApp-native ordering, with pre-orders, group orders, inventory visibility, and desk-delivery details. These are proposed approaches, not implemented features.",
@@ -44,7 +44,7 @@ const projects = [
     accent: "border-amber"
   },
   {
-    number: "04",
+    number: "06",
     category: "Institutional redesign",
     title: "Federal Training Centre Lagos",
     description: "A proposed complete website revamp and digital portal redesign for FTC Lagos. The plan covers a mobile-first institutional site, academic programmes and public notices, plus proposed online admissions and course registration workflows with submission tracking and an administrator dashboard. These are proposal scope items; the project is not presented as an approved deployment.",
@@ -108,7 +108,7 @@ export default function Home() {
               </div>
             </div>
             <div className="ml-auto mt-4 w-fit rounded-2xl bg-white px-5 py-4 text-ink shadow-soft">
-              <p className="text-2xl font-black">03</p><p className="text-[10px] font-bold uppercase tracking-widest text-slate-500">Featured projects</p>
+              <p className="text-2xl font-black">03</p><p className="text-[10px] font-bold uppercase tracking-widest text-slate-500">Live projects &amp; demos</p>
             </div>
           </div>
         </div>
@@ -154,12 +154,12 @@ export default function Home() {
         <div className="container-wide">
           <div className="flex flex-col justify-between gap-5 md:flex-row md:items-end">
             <div><p className="eyebrow">Selected work</p><h2 className="mt-3 text-4xl font-semibold tracking-tight text-ink md:text-5xl">Ideas made tangible.</h2></div>
-            <p className="max-w-md leading-7 text-slate-500">A selection of websites, digital concepts and transformation initiatives. Each item is labelled by its current status.</p>
+            <p className="max-w-md leading-7 text-slate-500">Three live websites or demos and three proposals, each clearly labelled by status.</p>
           </div>
           <div className="mt-12 grid gap-5 md:grid-cols-2">
             {projects.map((project) => (
               <article key={project.number} className={`project-card group rounded-3xl border border-slate-200 border-t-4 ${project.accent} bg-gradient-to-br from-white via-paper to-white p-7 shadow-soft md:p-9`}>
-                <div className="flex items-center justify-between"><span className="text-xs font-black tracking-widest text-slate-400">{project.number} / PROJECT</span><span className={`rounded-full px-3 py-1 text-[10px] font-bold uppercase tracking-wider ${project.status === "Proposal" || project.status.includes("Proposal") ? "bg-amber/15 text-ink" : "bg-teal/10 text-teal"}`}>{project.status}</span></div>
+                <div className="flex items-center justify-between"><span className="text-xs font-black tracking-widest text-slate-400">{project.number} / {project.status.includes("Proposal") ? "PROPOSAL" : "PROJECT"}</span><span className={`rounded-full px-3 py-1 text-[10px] font-bold uppercase tracking-wider ${project.status === "Proposal" || project.status.includes("Proposal") ? "bg-amber/15 text-ink" : "bg-teal/10 text-teal"}`}>{project.status}</span></div>
                 <p className="mt-8 text-xs font-bold uppercase tracking-[.14em] text-teal">{project.category}</p>
                 <h3 className="mt-2 text-2xl font-semibold text-ink">{project.title}</h3>
                 <p className="mt-4 min-h-20 leading-7 text-slate-500">{project.description}</p>
