@@ -118,7 +118,10 @@ export default function Home() {
         <div><p className="eyebrow">A little about me</p><h2 className="mt-4 text-4xl font-semibold tracking-tight text-ink md:text-5xl">Grounded in service. Driven by improvement.</h2></div>
         <div className="max-w-3xl">
           <p className="text-xl leading-9 text-slate-600">My work sits at the intersection of public administration, education, communication and technology. Through my public-service responsibilities and independent projects, I explore practical ways to improve how organisations communicate, manage information and deliver services.</p>
-          <p className="mt-5 leading-8 text-slate-500">I currently serve in the Federal Public Service and have undertaken a LEAD-P posting at the Office of the Head of the Civil Service of the Federation, within the Learning and Development Department’s Examinations Branch. My experience informs a practical interest in digitising administrative processes and designing accessible institutional services.</p>
+          <div className="mt-6 rounded-2xl border-l-4 border-teal bg-[#e9f3f3] p-5 md:p-6">
+            <p className="eyebrow">Federal public service</p>
+            <p className="mt-2 leading-8 text-slate-600">I currently serve in the Federal Public Service and have undertaken a <span className="font-semibold text-ink">LEAD-P posting</span> at the Office of the Head of the Civil Service of the Federation, within the Learning and Development Department’s Examinations Branch. My experience informs a practical interest in digitising administrative processes and designing accessible institutional services.</p>
+          </div>
           <a href="https://www.linkedin.com/in/olatunde-aboaba-98ba333ba/" target="_blank" rel="noreferrer" className="mt-7 inline-flex font-bold text-teal hover:text-ink">Connect on LinkedIn</a>
         </div>
       </section>
@@ -176,8 +179,8 @@ export default function Home() {
 
       <section id="expertise" className="container-wide py-24 md:py-28">
         <p className="eyebrow">What I bring</p><h2 className="mt-3 max-w-2xl text-4xl font-semibold tracking-tight text-ink md:text-5xl">A blend of operational insight and digital thinking.</h2>
-        <div className="mt-12 grid gap-0 border-y border-slate-200 md:grid-cols-2">
-          {expertise.map(([title, description], index) => <div key={title} className="border-b border-slate-200 py-8 md:px-7 md:odd:border-r md:odd:pl-0 md:even:pr-0"><span className="text-xs font-black text-teal">0{index + 1}</span><h3 className="mt-3 text-xl font-bold text-ink">{title}</h3><p className="mt-2 max-w-md leading-7 text-slate-500">{description}</p></div>)}
+        <div className="mt-12 grid gap-3 md:grid-cols-2">
+          {expertise.map(([title, description], index) => <div key={title} className="rounded-2xl border border-slate-200/80 bg-white/70 p-6 transition duration-300 hover:-translate-y-1 hover:border-teal/50 hover:bg-white hover:shadow-soft focus-within:border-teal/50 focus-within:shadow-soft"><span className="text-xs font-black text-teal">0{index + 1}</span><h3 className="mt-3 text-xl font-bold text-ink">{title}</h3><p className="mt-2 max-w-md leading-7 text-slate-500">{description}</p></div>)}
         </div>
         <div className="mt-12 flex flex-wrap items-center gap-3 text-xs font-bold text-slate-500"><span className="mr-2 uppercase tracking-widest text-slate-400">Tools & technologies</span>{["Next.js","TypeScript","GitHub","Vercel","Tailwind CSS","Digital workflow design"].map(item => <span key={item} className="rounded-full border border-slate-200 bg-white px-4 py-2">{item}</span>)}</div>
       </section>
@@ -194,7 +197,7 @@ export default function Home() {
           <p className="eyebrow">Have an idea in mind?</p>
           <div className="mt-4 grid gap-8 md:grid-cols-[1fr_auto] md:items-end">
             <div><h2 className="max-w-2xl text-4xl font-semibold tracking-tight md:text-6xl">Let’s make something meaningful.</h2><a className="mt-6 inline-block text-xl text-amber hover:text-white" href="mailto:olatundeaboaba@yahoo.com">olatundeaboaba@yahoo.com</a></div>
-            <div className="space-y-3 text-sm text-white/60"><p>Abuja, Nigeria</p><a href="https://wa.me/2348156002313" className="block hover:text-white" target="_blank" rel="noreferrer">+234 815 600 2313</a><a className="block hover:text-white" href="https://www.linkedin.com/in/olatunde-aboaba-98ba333ba/" target="_blank" rel="noreferrer">LinkedIn</a></div>
+            <div className="space-y-3 text-sm text-white/60"><p>Abuja, Nigeria</p><a href="https://wa.me/2348156002313" className="inline-flex rounded-full border border-teal/40 bg-teal/10 px-4 py-2.5 font-semibold text-white transition hover:border-teal hover:bg-teal hover:text-ink focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-teal" target="_blank" rel="noreferrer">WhatsApp · +234 815 600 2313</a><a className="block hover:text-white" href="https://www.linkedin.com/in/olatunde-aboaba-98ba333ba/" target="_blank" rel="noreferrer">LinkedIn</a></div>
           </div>
           <div className="mt-16 flex flex-col justify-between gap-3 border-t border-white/15 pt-6 text-xs text-white/35 md:flex-row"><span>© {new Date().getFullYear()} Olatunde Aboaba. All rights reserved.</span><span>Public service · Digital innovation · Strategy</span></div>
         </div>
