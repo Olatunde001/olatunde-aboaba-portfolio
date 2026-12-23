@@ -163,7 +163,7 @@ export default function Home() {
                 <p className="mt-8 text-xs font-bold uppercase tracking-[.14em] text-teal">{project.category}</p>
                 <h3 className="mt-2 text-2xl font-semibold text-ink">{project.title}</h3>
                 <p className="mt-4 min-h-20 leading-7 text-slate-500">{project.description}</p>
-                {project.href && <a href={project.href} target="_blank" rel="noreferrer" className="mt-7 inline-flex text-sm font-extrabold text-ink hover:text-teal">View project</a>}
+                {project.href && <a href={project.href} target="_blank" rel="noreferrer" className="mt-7 inline-flex text-sm font-extrabold text-ink hover:text-teal">{project.status === "Live website" ? "Visit website" : project.status === "Live demonstration" ? "View demo" : project.status === "Proposal / demo" ? "View proposal demo" : "View proposal demo"}</a>}
               </article>
             ))}
           </div>
